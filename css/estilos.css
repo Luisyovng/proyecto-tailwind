@@ -1,0 +1,88 @@
+/* ====== ESTILO GENERAL ====== */
+body {
+    font-family: 'Courier New', monospace;
+    background: radial-gradient(circle at center, #0f0c29, #302b63, #24243e);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #00ffcc;
+}
+
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.calculadora {
+    background: rgba(0, 0, 0, 0.8);
+    border: 3px solid #00ffcc;
+    box-shadow: 0 0 25px #00ffcc, 0 0 50px #ff00ff;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+}
+
+/* ====== TÍTULO ====== */
+.calculadora h1 {
+    font-size: 2rem;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 40px #ff00ff;
+    margin-bottom: 1.5rem;
+}
+
+/* ====== INPUTS ====== */
+.calculadora input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    background: black;
+    color: #00ffcc;
+    box-shadow: 0 0 10px #00ffcc inset;
+    font-family: 'Courier New', monospace;
+}
+
+/* ====== BOTONES ====== */
+.botones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.7rem;
+}
+
+.botones button {
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    color: black;
+    transition: all 0.2s ease;
+}
+
+/* Colores estilo neón */
+.btn-sumar { background-color: #00ffcc; box-shadow: 0 0 15px #00ffcc; }
+.btn-restar { background-color: #ff00ff; box-shadow: 0 0 15px #ff00ff; color: white; }
+.btn-multiplicar { background-color: #ffff00; box-shadow: 0 0 15px #ffff00; }
+.btn-dividir { background-color: #ff4444; box-shadow: 0 0 15px #ff4444; color: white; }
+
+.botones button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px white;
+}
+
+/* ====== RESULTADO ====== */
+#resultado {
+    margin-top: 1rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+    background: black;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px #00ffcc inset;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}

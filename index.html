@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="css/estilos.css" rel="stylesheet">
+  <title>Operaciones</title>
+</head>
+<body class="bg-gradient-to-br from-blue-200 via-purple-200 to-pink-200 min-h-screen flex items-center justify-center">
+
+  <div class="w-full max-w-sm bg-white bg-opacity-90 rounded-3xl shadow-2xl p-8 border-4 border-purple-400">
+    <h1 class="text-3xl font-extrabold text-center text-purple-700 mb-6 drop-shadow">Calculadora</h1>
+
+    <div class="flex flex-col gap-4 mb-6">
+      <input id="num1" type="number" placeholder="Primer número">
+      <input id="num2" type="number" placeholder="Segundo número">
+
+      <div class="flex gap-2 mt-4">
+        <button onclick="Sumar()">Sumar</button>
+        <button onclick="Restar()">Restar</button>
+        <button onclick="Multiplicar()">Multiplicar</button>
+        <button onclick="Dividir()">Dividir</button>
+      </div>
+    </div>
+
+    <div id="resultado" class="mt-4 text-lg font-semibold"></div>
+  </div>
+
+  <script src="js/operaciones.js"></script>
+</body>
+</html>
